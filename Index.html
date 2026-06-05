@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الروايات | Arab Web Novel Hub</title>
+    <style>
+        /* Modern Dark Mode Aesthetics */
+        :root {
+            --bg-color: #0d0f12;
+            --card-bg: #161a20;
+            --accent-color: #ca8a04; /* Gold accent */
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        /* Container */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 0 20px 0;
+            border-bottom: 1px solid #232932;
+        }
+
+        header h1 {
+            color: var(--accent-color);
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        /* Hero Call to Action */
+        .hero-cta {
+            background: linear-gradient(135deg, #1e242c, #161a20);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 30px 0;
+            border: 1px solid #2e3744;
+        }
+
+        .hero-cta h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #000;
+            font-weight: bold;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: transform 0.2s;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Novel Grid Section */
+        .section-title {
+            font-size: 1.2rem;
+            margin: 30px 0 15px 0;
+            color: var(--text-main);
+            border-right: 4px solid var(--accent-color);
+            padding-right: 10px;
+        }
+
+        .novel-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        /* For larger screens/tablet view if turned sideways */
+        @media (min-width: 600px) {
+            .novel-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .novel-card {
+            background-color: var(--card-bg);
+            border: 1px solid #232932;
+            border-radius: 10px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: #232932;
+            color: var(--accent-color);
+            padding: 4px 8px;
+            font-size: 0.75rem;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .novel-card h3 {
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            padding-left: 60px; /* Leave space for left-aligned tag */
+        }
+
+        .novel-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+        .novel-meta {
+            font-size: 0.8rem;
+            color: var(--accent-color);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px 0;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid #232932;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Header Section -->
+        <header>
+            <h1>بوابة الروايات الإلكترونية</h1>
+            <p>مجتمع مخصص لمؤلفي ومترجمي روايات الويب العرب</p>
+        </header>
+
+        <!-- Call to Action Section -->
+        <section class="hero-cta">
+            <h2>هل أنت مستعد لنشر فصولك الأولى؟</h2>
+            <p>سواء كنت تكتب عن أنظمة النماذج الرقمية، العوالم الداخلية الباطنية، أو روايات الخيال التاريخي؛ شارك إبداعك مع آلاف القراء العرب.</p>
+            <a href="#" class="btn">أنشئ حساب كاتب الآن</a>
+        </section>
+
+        <!-- Recent Works Grid -->
+        <h2 class="section-title">أحدث الروايات الشائعة</h2>
+        
+        <section class="novel-grid">
+            
+            <!-- Card 1 -->
+            <div class="novel-card">
+                <span class="novel-tag">فانتازيا / نظام</span>
+                <h3>طريق النطاق الداخلي</h3>
+                <p>في عالم تحكمه القوانين القديمة، يستيقظ شاب ليكتشف أن روحه تحتوي على مجال باطني فريد يسمح له بتخطي بوابات القوة...</p>
+                <div class="novel-meta">📝 ٣٠ فصل • ⭐️ ٤.٩</div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="novel-card">
+                <span class="novel-tag">تاريخي / دراما</span>
+                <h3>ظلال التيجان الثلاثة</h3>
+                <p>مؤامرات سياسية وصراعات على السلطة عبر الممالك القديمة، حيث يتم تداول الخيوط والتاج الذهبي بثمن باهظ من الدماء.</p>
+                <div class="novel-meta">📝 ٤٥ فصل • ⭐️ ٤.٧</div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="novel-card">
+                <span class="novel-tag">خيال علمي</span>
+                <h3>سجلات زيلان المستكشف</h3>
+                <p>رحلة ملحمية عبر مجرات منسية بحثاً عن شظايا الطاقة المفقودة لإعادة التوازن للكون المنهار.</p>
+                <div class="novel-meta">📝 ١٢ فصل • ⭐️ ٤.٥</div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="novel-card">
+                <span class="novel-tag">غموض</span>
+                <h3>أسرار غابة الخيزران</h3>
+                <p>مزارع شاب يكتشف إرثاً غامضاً مدفوناً تحت جذور الأشجار يغير مسار عالم الزراعة والروحانيات بالكامل.</p>
+                <div class="novel-meta">📝 ٨٨ فصل • ⭐️ ٤.٨</div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 منصة روايات الويب العربية. جميع الحقوق محفوظة.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
